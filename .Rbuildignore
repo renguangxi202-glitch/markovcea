@@ -1,0 +1,6 @@
+^data-raw$
+^LICENSE\.md$
+^_pkgdown\.yml$
+^docs$
+^\.github$
+^markovcea\.Rproj$
