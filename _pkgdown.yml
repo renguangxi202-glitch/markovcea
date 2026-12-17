@@ -1,0 +1,6 @@
+url: https://renguangxi202-glitch.github.io/markovcea/
+template:
+  bootstrap: 5
+home:
+  title: markovcea
+  description: Markov cohort models for cost-effectiveness analysis in R

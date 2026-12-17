@@ -7,9 +7,11 @@
 [![R-CMD-check](https://github.com/renguangxi202-glitch/markovcea/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/renguangxi202-glitch/markovcea/actions/workflows/R-CMD-check.yaml)
 ![R](https://img.shields.io/badge/R-%3E%3D%204.1-276DC3?logo=r&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
-![Version](https://img.shields.io/badge/version-1.0.0-1b3a5c)
+![Version](https://img.shields.io/badge/version-1.1.0-1b3a5c)
 ![Dependencies](https://img.shields.io/badge/dependencies-base%20R%20only-2a9d8f)
 ![Tests](https://img.shields.io/badge/tests-107%20passing-e9c46a)
+
+📖 **Documentation site / 在线文档**: <https://renguangxi202-glitch.github.io/markovcea/>
 
 ---
 

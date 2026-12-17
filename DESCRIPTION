@@ -1,6 +1,6 @@
 Package: markovcea
 Title: Markov Cohort Models for Cost-Effectiveness Analysis
-Version: 1.0.0
+Version: 1.1.0
 Authors@R: person("Antide", email = "294801010+renguangxi202-glitch@users.noreply.github.com", role = c("aut", "cre"))
 Description: A lightweight toolkit for Markov cohort models in cost-effectiveness
     analysis: cycle-by-cycle simulation with half-cycle correction and discounting,
@@ -12,9 +12,10 @@ License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 LazyData: true
-URL: https://github.com/renguangxi202-glitch/markovcea
+URL: https://renguangxi202-glitch.github.io/markovcea/, https://github.com/renguangxi202-glitch/markovcea
 BugReports: https://github.com/renguangxi202-glitch/markovcea/issues
-Suggests: testthat (>= 3.0.0)
+Suggests: testthat (>= 3.0.0), knitr, rmarkdown
+VignetteBuilder: knitr
 Config/testthat/edition: 3
 Depends: R (>= 4.1.0)
 Config/roxygen2/version: 8.1.2

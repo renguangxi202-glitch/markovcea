@@ -7,3 +7,5 @@
 *.Rcheck/
 markovcea.Rcheck/
 ..Rcheck/
+docs/
+inst/doc/

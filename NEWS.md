@@ -1,3 +1,10 @@
+# markovcea 1.1.0
+
+* Add a "Getting started with markovcea" vignette covering the three-state cohort
+  model, time-varying transitions, incremental analysis, the efficiency frontier,
+  CEAC and EVPI.
+* Add a pkgdown documentation site: <https://renguangxi202-glitch.github.io/markovcea/>.
+
 # markovcea 1.0.0
 
 * First release.
